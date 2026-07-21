@@ -1,0 +1,395 @@
+Design an ultra-premium, futuristic corporate website for "M87 Intelligence", an Artificial Intelligence, IoT, Smart City, Geospatial Intelligence, and Digital Transformation company. The website should feel like a blend of Apple, OpenAI, Palantir, Anduril, SpaceX, Stripe, Tesla, Huawei, and IBM Research. It must communicate cutting-edge innovation, trust, sophistication, and government-grade technology.
+
+Design Language
+
+Minimalistic luxury.
+
+Dark mode only.
+
+Primary colors:
+
+Deep Space Black (#050505)
+Graphite (#111111)
+Cosmic White (#F7F7F7)
+Orange Energy (#FF7A1A)
+Electric Blue (#00B8FF)
+
+The website should use cinematic lighting, premium glassmorphism, soft gradients, subtle glowing elements, blurred reflections, floating holographic panels, and elegant motion design.
+
+The M87 logo (black hole with orange accretion ring) should become the central visual identity.
+
+Overall Experience
+
+The website should feel like entering a futuristic AI headquarters.
+
+Every section should have smooth parallax scrolling.
+
+Scrolling should trigger cinematic transitions.
+
+Cards should float.
+
+Background particles should slowly move.
+
+Subtle gravitational distortion effects should appear around the M87 logo.
+
+Micro-interactions everywhere.
+
+No generic stock imagery.
+
+Everything should feel custom-built.
+
+Hero Section
+
+Full-screen.
+
+Deep space background.
+
+The M87 black hole slowly rotates with realistic gravitational lensing.
+
+Small particles orbit around it.
+
+Soft orange light illuminates the page.
+
+Large typography:
+
+Building Intelligence Beyond Tomorrow
+
+Subtitle:
+
+Artificial Intelligence • Smart Cities • IoT • Computer Vision • Geospatial Intelligence • Digital Infrastructure
+
+CTA Buttons:
+
+Explore Our Solutions
+
+Request Executive Presentation
+
+As the user scrolls, the black hole expands slightly while the next section fades upward.
+
+Navigation
+
+Floating transparent glass navigation.
+
+Logo left.
+
+Menu:
+
+Home
+
+Solutions
+
+Industries
+
+Projects
+
+Innovation Lab
+
+About
+
+Contact
+
+On scroll:
+
+Navigation becomes frosted glass with blur.
+
+About M87
+
+Massive typography.
+
+"We engineer intelligent systems that transform governments, cities, industries, and infrastructure."
+
+Animated statistics:
+
+AI Models Deployed
+
+IoT Devices
+
+Smart Infrastructure
+
+Prediction Accuracy
+
+Enterprise Solutions
+
+Solutions Section
+
+Each solution displayed as floating premium glass cards.
+
+Hover animation:
+
+Cards elevate.
+
+Orange glow appears.
+
+3D icon rotates slightly.
+
+Solutions:
+
+FloodSense
+
+SafeCity AI
+
+CityVision
+
+Smart Waste
+
+Environmental Intelligence
+
+Digital Twin Platform
+
+AI Surveillance
+
+Enterprise AI
+
+FloodSense Showcase
+
+This should look like a product launch page.
+
+Massive FloodSense hero.
+
+Interactive smart city.
+
+Animated drainage network.
+
+AI cameras.
+
+IoT sensors.
+
+Command center.
+
+Dashboard mockups.
+
+Citizen mobile app.
+
+Everything connected with glowing animated data lines.
+
+CTA:
+
+Explore FloodSense
+
+Industries
+
+Interactive globe.
+
+Hover countries.
+
+Show industries:
+
+Government
+
+Oil & Gas
+
+Transportation
+
+Utilities
+
+Agriculture
+
+Environment
+
+Emergency Management
+
+Telecommunications
+
+Ports
+
+Smart Cities
+
+Innovation Lab
+
+This section should feel like entering a classified research facility.
+
+Animated AI neural network.
+
+Digital twins.
+
+Satellites.
+
+Autonomous drones.
+
+Robotics.
+
+Computer vision.
+
+Large quote:
+
+"We don't build software.
+
+We build intelligence."
+
+Projects
+
+Premium timeline.
+
+Each project expands into:
+
+Images.
+
+Videos.
+
+Results.
+
+Technology used.
+
+Impact.
+
+Executive Dashboard Preview
+
+Floating curved monitor.
+
+Animated live dashboard.
+
+GIS maps.
+
+AI alerts.
+
+Predictive analytics.
+
+Real-time IoT monitoring.
+
+Charts animate continuously.
+
+Technologies
+
+Animated orbit around the black hole.
+
+AI
+
+Machine Learning
+
+Computer Vision
+
+IoT
+
+Satellite Data
+
+GIS
+
+Cloud Computing
+
+Edge AI
+
+LoRaWAN
+
+5G
+
+Digital Twins
+
+Blockchain
+
+Partners
+
+Animated logos.
+
+Government agencies.
+
+Cloud providers.
+
+Telecommunications.
+
+Universities.
+
+Technology partners.
+
+Testimonials
+
+Elegant glass cards.
+
+Smooth horizontal scrolling.
+
+Government style.
+
+Enterprise style.
+
+Contact
+
+Dark futuristic office.
+
+Interactive world map.
+
+Headquarters.
+
+Contact form.
+
+Schedule Presentation.
+
+Download Company Profile.
+
+Footer
+
+Huge M87 logo.
+
+Orange glow.
+
+Tagline:
+
+See Farther.
+Think Deeper.
+Build Intelligence.
+
+Motion Design
+
+Every element should animate.
+
+Nothing static.
+
+Luxury motion.
+
+Apple-level smoothness.
+
+120 FPS feel.
+
+Premium easing.
+
+No excessive animation.
+
+Elegant only.
+
+Typography
+
+Use:
+
+Space Grotesk
+
+General Sans
+
+Satoshi
+
+Inter
+
+Large bold headings.
+
+Clean spacing.
+
+Huge white space.
+
+Minimal text.
+
+UI Style
+
+Apple + Stripe + Palantir + Tesla + SpaceX + OpenAI.
+
+No templates.
+
+No Bootstrap feel.
+
+Every component should feel handcrafted.
+
+Development Requirements
+Framework: Next.js 15 (App Router) + TypeScript
+Styling: Tailwind CSS v4 + shadcn/ui
+Animations: Framer Motion + GSAP + Lenis smooth scrolling
+3D Graphics: Three.js / React Three Fiber for the rotating M87 black hole
+Icons: Lucide React
+Charts: Recharts or ECharts
+Maps: Mapbox GL JS
+Performance: 90+ Lighthouse score
+Responsive: Mobile-first with desktop cinematic enhancements
+SEO: Enterprise-grade metadata and schema
+Accessibility: WCAG 2.2 AA compliance
+Final Brand Positioning
+
+M87 Intelligence should not look like a Nigerian startup.
+
+It should look like Africa's answer to Palantir—a company capable of delivering AI platforms for governments, smart cities, national infrastructure, and critical industries.
+
+With the logo you've designed and the FloodSense project, you already have the foundation of a premium technology brand. The website should reinforce that positioning from the very first second a visitor lands on it.
